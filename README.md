@@ -1,25 +1,44 @@
-# NOVA GRID
+# NOVA GRID — Renewable Energy Concept
 
-A renewable-energy website concept showcasing solar, wind, energy storage and smart-city solutions, with a modern dark liquid-glass visual style.
+A multi-page renewable-energy website concept presenting solar, wind, energy storage, and smart-city solutions through a modern dark liquid-glass visual direction.
+
+## Highlights
+
+- Renewable-energy focused home page.
+- Dedicated solutions and technology sections.
+- Project showcase and dashboard concept.
+- About and contact pages.
+- Responsive navigation and custom interface styling.
+- Search-engine basics including a sitemap, robots file, and canonical homepage URL.
 
 ## Pages
-- `index.html` — home
-- `about.html` — about
-- `solutions.html` — solutions
-- `technology.html` — technology
-- `projects.html` — projects
-- `dashboard.html` — dashboard concept
-- `contact.html` — contact
 
-## Built with
-HTML5, CSS3, Bootstrap 5, Font Awesome and JavaScript.
+| File | Purpose |
+| --- | --- |
+| `index.html` | Home page |
+| `about.html` | About NOVA GRID |
+| `solutions.html` | Energy solutions |
+| `technology.html` | Technology overview |
+| `projects.html` | Project showcase |
+| `dashboard.html` | Dashboard concept |
+| `contact.html` | Contact page |
+
+## Tech stack
+
+HTML5 · CSS3 · Bootstrap 5 · JavaScript · Font Awesome · Google Fonts
 
 ## Live demo
-https://nova-grid-one.vercel.app/
+
+[Visit NOVA GRID](https://nova-grid-one.vercel.app/)
 
 ## Run locally
-Open `index.html` in a modern browser. Keep `style.css` and `script.js` alongside the HTML files. CDN assets require an internet connection.
 
----
+Clone or download this repository and open `index.html` in a modern browser. Keep `style.css` and `script.js` alongside the HTML files. CDN-hosted assets require an internet connection.
 
-Designed and developed by Muhammad Moiz.
+## Project type
+
+Frontend renewable-energy website concept. The dashboard is a presentation interface and should not be treated as a live energy monitoring service.
+
+## Credits
+
+Designed and developed by **Muhammad Moiz**.
